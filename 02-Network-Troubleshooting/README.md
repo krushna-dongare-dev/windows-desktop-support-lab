@@ -118,3 +118,13 @@ Successfully practised common Windows network diagnostic commands and verified D
 ## Note
 
 This practical was performed on a personal Windows laptop as a hands-on learning exercise.
+
+## Project Evidence
+
+### Network Connectivity Test (Ping)
+
+![Network Connectivity Ping](../Screenshots/network-connectivity-ping.png)
+
+### DNS Resolution Test (NSLookup)
+
+![DNS Resolution](../Screenshots/dns-resolution-nslookup.png)

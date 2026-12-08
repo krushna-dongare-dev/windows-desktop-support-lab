@@ -73,3 +73,9 @@ Successfully identified unknown devices using Hardware IDs, installed available 
 ## Note
 
 This practical was performed on a personal Windows laptop as a hands-on learning exercise.
+
+## Project Evidence
+
+### Device Manager After Driver Installation
+
+![Device Manager](../Screenshots/device-manager-after-driver-installation.png)
